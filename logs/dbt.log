@@ -121,3 +121,32 @@ Happy modeling!
 [0m13:27:28.873024 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d6eceb6df30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d6ec983d490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d6ec9933570>]}
 [0m13:27:28.873650 [debug] [MainThread]: Flushing usage events
 [0m13:27:29.777692 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m04:32:40.636247 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bae53891400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bae55ac7890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bae5224fc50>]}
+
+
+============================== 04:32:40.639858 | 7e45410a-6519-4175-8242-60b3fe84138d ==============================
+[0m04:32:40.639858 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m04:32:40.640734 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'version_check': 'True', 'log_cache_events': 'False', 'cache_selected_only': 'False', 'empty': 'None', 'printer_width': '80', 'use_experimental_parser': 'False', 'write_json': 'True', 'quiet': 'False', 'use_colors': 'True', 'debug': 'False', 'introspect': 'True', 'profiles_dir': '/home/codespace/.dbt', 'fail_fast': 'False', 'target_path': 'None', 'no_print': 'None', 'invocation_command': 'dbt init --skip-profile-setup movies_project', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'hints_enabled': 'True', 'log_path': 'logs', 'indirect_selection': 'eager', 'log_format': 'default', 'partial_parse': 'True', 'maximum_seed_size_mib': '1', 'static_parser': 'True'}
+[0m04:32:40.641443 [debug] [MainThread]: Tracking: tracking
+[0m04:32:40.699969 [debug] [MainThread]: Starter project path: /usr/local/python/3.14.2/lib/python3.14/site-packages/dbt/include/starter_project
+[0m04:32:40.705310 [info ] [MainThread]: Your new dbt project "movies_project" was created!
+Initialized new project in /workspaces/dbt-practice/movies_project/movies_project
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m04:32:40.709943 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.27065378, "process_in_blocks": "280", "process_kernel_time": 0.255046, "process_mem_max_rss": "136856", "process_out_blocks": "80", "process_user_time": 3.038722}
+[0m04:32:40.711634 [debug] [MainThread]: Command `dbt init` succeeded at 04:32:40.711481 after 0.27 seconds
+[0m04:32:40.713208 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bae522b9350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bae5225e330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bae520dc270>]}
+[0m04:32:40.716297 [debug] [MainThread]: Flushing usage events
+[0m04:32:41.535739 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,12 @@
+movies_project:
+  target: dev
+  outputs:
+    dev:
+      type: redshift
+      host: "{{ env_var('RS_HOST') }}"
+      user: admin
+      password: "{{ env_var('RS_PASSWORD') }}"
+      port: 5439
+      dbname: dev
+      schema: analytics
+      threads: 1

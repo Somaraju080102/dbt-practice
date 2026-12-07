@@ -1,0 +1,1 @@
+select colname, raw_field_value, err_reason from stl_load_errors order by starttime desc limit 5
